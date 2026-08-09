@@ -1,0 +1,379 @@
+/* Reset Style */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+
+/* Common Style */
+.common-btn {
+    background-color: #FD6E0A;
+    padding: 18px 36px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.outline-btn {
+    background-color: white;
+    padding: 18px 36px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #FD6E0A;
+    border: 1px solid #FD6E0A;
+    cursor: pointer;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 45px;
+}
+
+.logo-r {
+    color: #FD6E0A;
+}
+
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+    font-size: 20px;
+    align-items: center;
+}
+
+ul li a {
+    text-decoration: none;
+}
+/* hero section style */
+.hero-parent-root{
+background-color: #FFF8F3;;
+}
+.hero-parent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.hero-left-eyebrow{
+    font-size: 45px;
+    font-weight: 600;
+}
+.hero-left h1{
+    font-size: 85px;
+    font-weight: bold;
+    color: #181818;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.hero-left-copy{
+    font-size: 18px;
+    font-weight: 500;
+    color: #757575;
+}
+
+.hero-left-btn-parent{
+    margin-top: 30px;
+}
+.about-parent{
+    background-color: #FFF8F3;
+    border-radius: 10px;
+    margin: 130px auto;
+    padding: 130px;
+    text-align: center;
+}
+.about-parent p{
+    margin: 10px 0;
+}
+.about-parent h2{
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.what-i-do-parent{
+    background-color: #ffffff;
+    margin: 130px auto;
+    text-align: center;
+}
+.what-i-do-parent h2{
+        font-size: 35px;
+        margin-bottom: 30px;
+}
+.what-do-cards{
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+.what-do-cards .card-1{
+    border-radius: 5px;
+    border: .5px solid rgb(255, 137, 82);
+    padding: 30px;
+    text-align: left;
+}
+
+.what-do-cards .card-1 h3{
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.what-do-cards .card-1 p{
+    color: #757575;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Main Section */
+.resume-section {
+    max-width: 1200px;
+    margin: 130px auto;
+    padding: 20px 0 36px;
+}
+
+
+/* Main Heading */
+.resume-title {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    color: #222;
+
+    margin-bottom: 66px;
+}
+
+
+/* Two Columns */
+.resume-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+
+/* Column */
+.resume-column {
+    width: 100%;
+}
+
+
+/* Column Heading */
+.column-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #4a4a4a;
+
+    margin-bottom: 20px;
+}
+
+
+/* Resume Item */
+.resume-item {
+    padding-bottom: 25px;
+    margin-bottom: 18px;
+
+    border-bottom: 1px solid #e3e3e3;
+}
+
+
+/* Job / Degree Title */
+.resume-item h4 {
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    color: #4a4a4a;
+
+    margin-bottom: 6px;
+}
+
+
+/* University / Company + Date */
+.resume-meta {
+    font-size: 20px;
+    line-height: 1.4;
+
+    color: #666;
+
+    margin-bottom: 11px;
+}
+
+
+/* Description */
+.resume-description {
+    font-size: 16px;
+    line-height: 1.65;
+    max-width: 500px;
+
+    color: #888;
+}
+
+
+/* Download Button Container */
+.download-wrapper {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 30px;
+}
+
+
+/* Download Button */
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 10px 13px;
+
+    background-color: #ff6b00;
+    color: #ffffff;
+
+    border-radius: 4px;
+
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: background-color 0.2s ease;
+}
+
+
+/* Button Hover */
+.download-btn:hover {
+    background-color: #e85f00;
+}
+
+
+/* Download Icon */
+.download-icon {
+    font-size: 15px;
+    line-height: 1;
+}
+
+
+/* Responsive */
+@media (max-width: 650px) {
+
+    .resume-section {
+        padding: 20px;
+    }
+
+    .resume-title {
+        margin-bottom: 40px;
+    }
+
+    .resume-columns {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+}
+
+.my-works{
+    text-align: center;
+ }
+ .my-works h2{
+    font-size: 35px;
+ }
+
+ .gallery{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    grid-auto-rows: 300px;
+    grid-template-areas:
+    "one two three"
+    "four two six"
+    "four five six"
+ }
+.gallery img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.box-1{
+    grid-area: one;
+}
+.box-2{
+    grid-area: two;
+}
+.box-3{
+    grid-area: three;
+}
+.box-4{
+    grid-area: four;
+}
+
+.box-5{
+    grid-area: five;
+}
+.box-6{
+    grid-area: six;
+}
+footer{
+    text-align: center;
+    margin-top: 130px !important;
+    background-color: #FFF8F3;
+    max-width: 100% !important;
+    padding-top: 130PX;
+    padding-bottom: 130px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 100px;
+}
+.footer-left p{
+    margin: 20px 0;
+    line-height: normal;
+}
+.footer-left h2{
+    font-size: 35px;
+}
+footer form h2{
+    font-size: 35px;
+        text-align: left;
+        margin-left: 24px;
+
+}
+footer form input, footer form textarea{
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background-color: #ffffff;
+    padding: 18px 30px;
+    border-radius: 5px;
+    margin: 24px;
+    display: block;
+    width: 460px;
+}
+
